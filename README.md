@@ -70,9 +70,10 @@ This project demonstrates how Machine Learning can analyse medical data and pred
 
 ## 10. Project Files
 - `04_Diabetes_Prediction_Sample.csv` – Dataset
-- `diabetes_prediction.ipynb` – Python implementation
+- `TASK4_DISEASE_PREDICTION_FROM_MEDICAL.ipynb` – Python implementation
 - `Project_Explanation.docx` – Project documentation
-- `README.md` – Project information
+- `README.m` – Project information
+- `diabetes_prediction_model.pkl`
 
 ## 11. Disclaimer
 This project is developed for educational purposes only. It is based on a small sample dataset and is not a medical diagnosis or a replacement for professional medical advice.
